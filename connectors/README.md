@@ -1,0 +1,1 @@
+# Connector Documentation\n\nSee the main [Connectors Repository](https://github.com/ServerlessKit/connectors) for development guides and marketplace information.
